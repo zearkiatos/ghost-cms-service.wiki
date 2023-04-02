@@ -49,6 +49,22 @@ https://user-images.githubusercontent.com/10298615/229384517-6d7eb616-dea2-4649-
 
 https://user-images.githubusercontent.com/10298615/229384529-1419dd69-aba9-4ef4-a623-8d58826cfb4e.mov
 
+## Tags
+
+1. Listar Tags
+
+https://user-images.githubusercontent.com/10298615/229384836-6db8917d-c1e2-4a16-bbec-2720f2026f2e.mov
+
+2. Creación de nuevo Tag
+
+https://user-images.githubusercontent.com/10298615/229384882-70c41f28-73a0-47ba-8dfc-09f9015c62fe.mov
+
+
+
+
+
+
+
 
 
 
