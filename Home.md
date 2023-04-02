@@ -43,7 +43,13 @@ https://user-images.githubusercontent.com/10298615/229383628-ada3f9bc-d979-4d2c-
 
 1. Listar paginas y filtrar por clasificación de páginas
 
+https://user-images.githubusercontent.com/10298615/229384517-6d7eb616-dea2-4649-94d7-dca57dde8ed6.mov
+
 2. Editar una página existente
+
+https://user-images.githubusercontent.com/10298615/229384529-1419dd69-aba9-4ef4-a623-8d58826cfb4e.mov
+
+
 
 
 
