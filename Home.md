@@ -59,6 +59,19 @@ https://user-images.githubusercontent.com/10298615/229384836-6db8917d-c1e2-4a16-
 
 https://user-images.githubusercontent.com/10298615/229384882-70c41f28-73a0-47ba-8dfc-09f9015c62fe.mov
 
+## Members
+
+1. Listar miembros
+
+https://user-images.githubusercontent.com/10298615/229385062-dfd0580c-21fa-41b3-8e92-bf430c50253a.mov
+
+2. Crear un nuevo miembro
+
+https://user-images.githubusercontent.com/10298615/229385199-f74f3e77-62f3-4108-9c65-1266362105ce.mov
+
+
+
+
 
 
 
