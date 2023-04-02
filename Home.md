@@ -19,6 +19,23 @@ https://user-images.githubusercontent.com/10298615/229382584-7819dac4-dc9f-4739-
 
 https://user-images.githubusercontent.com/10298615/229382654-bfc3b39e-afda-4cdd-ba09-10e96994e6c8.mov
 
+## Explore
+
+1. Filtro por categorías
+
+https://user-images.githubusercontent.com/10298615/229383090-c0b11804-d246-4a1f-8909-58fd12c0542a.mov
+
+2. Filtro por lenguaje
+
+https://user-images.githubusercontent.com/10298615/229383215-ba39c89a-504c-4e83-bf07-682f1c5b28b0.mov
+
+
+
+
+
+
+
+
 
 
 
