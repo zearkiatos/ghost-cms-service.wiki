@@ -39,6 +39,12 @@ https://user-images.githubusercontent.com/10298615/229383616-6244bcd4-fbae-40f9-
 
 https://user-images.githubusercontent.com/10298615/229383628-ada3f9bc-d979-4d2c-ae7c-23169a23198a.mov
 
+## Pages
+
+1. Listar paginas y filtrar por clasificación de páginas
+
+2. Editar una página existente
+
 
 
 
