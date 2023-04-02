@@ -29,6 +29,19 @@ https://user-images.githubusercontent.com/10298615/229383090-c0b11804-d246-4a1f-
 
 https://user-images.githubusercontent.com/10298615/229383215-ba39c89a-504c-4e83-bf07-682f1c5b28b0.mov
 
+## Posts
+
+1. Filtrar post
+
+https://user-images.githubusercontent.com/10298615/229383616-6244bcd4-fbae-40f9-a4fc-bca12c00eeac.mov
+
+2. Filtrar tag
+
+https://user-images.githubusercontent.com/10298615/229383628-ada3f9bc-d979-4d2c-ae7c-23169a23198a.mov
+
+
+
+
 
 
 
