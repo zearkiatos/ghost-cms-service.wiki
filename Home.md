@@ -69,6 +69,18 @@ https://user-images.githubusercontent.com/10298615/229385062-dfd0580c-21fa-41b3-
 
 https://user-images.githubusercontent.com/10298615/229385199-f74f3e77-62f3-4108-9c65-1266362105ce.mov
 
+## Add your Sites
+
+1. Configurar un nuevo sitio
+
+https://user-images.githubusercontent.com/10298615/229385544-332a1ad7-e57b-40f6-96f8-5c171c0fa498.mov
+
+2. Previsualización del sitio creado
+
+https://user-images.githubusercontent.com/10298615/229385676-154e7cf4-c1c4-4932-b4cb-1d3651ca249d.mov
+
+
+
 
 
 
