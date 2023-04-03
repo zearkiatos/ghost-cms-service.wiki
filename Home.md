@@ -33,7 +33,7 @@ https://user-images.githubusercontent.com/10298615/229386677-9762040f-3447-424c-
 
 1. Filtrar post
 
-https://user-images.githubusercontent.com/10298615/229383616-6244bcd4-fbae-40f9-a4fc-bca12c00eeac.mov
+https://user-images.githubusercontent.com/10298615/229388148-d45ddf9c-978e-4465-b489-3814ade4f59e.mov
 
 2. Filtrar tag
 
