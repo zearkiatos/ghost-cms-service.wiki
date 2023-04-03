@@ -43,7 +43,7 @@ https://user-images.githubusercontent.com/10298615/229388343-ebdc0748-b1fd-4e7e-
 
 1. Listar paginas y filtrar por clasificación de páginas
 
-https://user-images.githubusercontent.com/10298615/229384517-6d7eb616-dea2-4649-94d7-dca57dde8ed6.mov
+https://user-images.githubusercontent.com/10298615/229388466-d96ab3df-cb1f-44b5-bc29-a766cead91e7.mov
 
 2. Editar una página existente
 
