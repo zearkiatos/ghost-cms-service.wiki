@@ -79,6 +79,18 @@ https://user-images.githubusercontent.com/10298615/229385544-332a1ad7-e57b-40f6-
 
 https://user-images.githubusercontent.com/10298615/229385676-154e7cf4-c1c4-4932-b4cb-1d3651ca249d.mov
 
+## New Page
+1. Crear nuevo Post eligiendo un feature
+
+
+https://user-images.githubusercontent.com/10298615/229386101-e987cd4b-8146-4b90-ae2d-2601b3028f52.mov
+
+2. Previsualizar Post
+
+https://user-images.githubusercontent.com/10298615/229386498-1a1512cd-d703-46d9-8abc-e6a55e3239dd.mov
+
+
+
 
 
 
