@@ -87,7 +87,9 @@ https://user-images.githubusercontent.com/10298615/229386101-e987cd4b-8146-4b90-
 
 2. Previsualizar Post
 
-https://user-images.githubusercontent.com/10298615/229386498-1a1512cd-d703-46d9-8abc-e6a55e3239dd.mov
+https://user-images.githubusercontent.com/10298615/229387142-9d86577b-2a18-4199-9994-8f44c1bf9cd5.mov
+
+
 
 
 
