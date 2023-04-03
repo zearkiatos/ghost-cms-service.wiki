@@ -37,7 +37,7 @@ https://user-images.githubusercontent.com/10298615/229388148-d45ddf9c-978e-4465-
 
 2. Filtrar tag
 
-https://user-images.githubusercontent.com/10298615/229383628-ada3f9bc-d979-4d2c-ae7c-23169a23198a.mov
+https://user-images.githubusercontent.com/10298615/229388343-ebdc0748-b1fd-4e7e-919e-b94397969062.mov
 
 ## Pages
 
