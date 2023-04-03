@@ -77,7 +77,7 @@ https://user-images.githubusercontent.com/10298615/229385544-332a1ad7-e57b-40f6-
 
 2. Previsualización del sitio creado
 
-https://user-images.githubusercontent.com/10298615/229385676-154e7cf4-c1c4-4932-b4cb-1d3651ca249d.mov
+https://user-images.githubusercontent.com/10298615/229388664-112042b2-8d3d-457d-881f-062d544f51a4.mov
 
 ## New Page
 1. Crear nuevo Post eligiendo un feature
