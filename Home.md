@@ -89,6 +89,16 @@ https://user-images.githubusercontent.com/10298615/229386101-e987cd4b-8146-4b90-
 
 https://user-images.githubusercontent.com/10298615/229387142-9d86577b-2a18-4199-9994-8f44c1bf9cd5.mov
 
+## New Page
+
+1. Crear una nueva página
+
+https://user-images.githubusercontent.com/10298615/229387483-1af05f30-12c7-4e7c-bbb3-724a2bc26d23.mov
+
+2. Crear nueva página eligiendo un feature
+
+https://user-images.githubusercontent.com/10298615/229387746-af6217b8-b703-4f06-a721-e2d5ab4d9522.mov
+
 
 
 
